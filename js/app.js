@@ -809,7 +809,7 @@ function render(){
   const nb=$("note-mode"),cb=$("clear-cell");nb.classList.toggle("active",noteMode);nb.setAttribute("aria-pressed",String(noteMode));nb.dataset.state=noteMode?"ON":"OFF";cb.disabled=selectedCell===null;return;
  }
  if(current.mode==="ninepractice2"){
-  const puzzle=[[0,0,7,3,0,5,4,9,6],[0,3,6,4,0,2,0,1,0],[5,4,0,6,9,8,0,0,7],[0,5,0,0,2,0,0,0,0],[1,0,0,5,0,4,0,0,2],[0,0,0,0,8,0,0,5,0],[8,0,0,2,5,3,0,6,9],[0,9,0,8,0,1,5,2,0],[6,2,5,7,0,9,1,0,0]];
+  const puzzle=[[0,0,7,3,0,5,4,9,6],[0,3,6,4,0,2,0,0,0],[5,4,0,6,9,8,0,0,7],[0,5,0,0,2,0,0,0,0],[1,0,0,5,0,4,0,0,2],[0,0,0,0,8,0,0,5,0],[8,0,0,2,5,3,0,6,9],[0,9,0,8,0,1,5,2,0],[0,2,5,7,0,9,1,0,0]];
   const targets=[{r:0,c:4,candidates:[1,7]},{r:1,c:4,candidates:[1,7]},{r:7,c:4,candidates:[4,6]},{r:8,c:4,candidates:[4,6]},{r:4,c:4,answer:3}];
   const state=window.ninePractice2State||(window.ninePractice2State={index:0,notes:{},values:{}});
   const target=targets[Math.min(state.index,4)];
