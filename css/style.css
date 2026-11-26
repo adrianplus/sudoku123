@@ -723,3 +723,19 @@ html[dir="rtl"] #language-select {
     padding-right: 9px;
   }
 }
+/* 第四十五步：高級技巧（一）四個目標格的辨識標記 */
+.advanced-note1-board .advanced-note-target{position:relative;}
+.advanced-note1-board .advanced-note-label{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#dc2626;font-size:clamp(18px,3.8vw,34px);font-weight:700;pointer-events:none;opacity:.9;}
+.advanced-note1-board .advanced-note-target .pencil-mini-grid{position:absolute;inset:2px;}
+.advanced-note1-board .advanced-note-target.has-note .advanced-note-label{opacity:.22;font-size:clamp(10px,1.6vw,14px);align-items:flex-start;justify-content:flex-start;}
+.advanced-note1-board .target-current{box-shadow:inset 0 0 0 3px #2563eb;background:#eaf2ff!important;}
+
+/* BUGFIX 第45步：不顯示國字目標標記；候選筆記為紅色小字；9鍵固定單排。 */
+#grid.advanced-note1-board .advanced-note-label{display:none!important;}
+#grid.advanced-note1-board .advanced-note-target{position:relative;background:#fffdf5;}
+#grid.advanced-note1-board .advanced-note-target .pencil-mini-grid{position:absolute;inset:4%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));width:92%;height:92%;align-items:center;justify-items:center;pointer-events:none;}
+#grid.advanced-note1-board .pencil-note{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:clamp(.65rem,1.6vw,.95rem)!important;line-height:1;font-weight:700;color:#d62828!important;}
+#grid.advanced-note1-board .pencil-note:not(.filled){visibility:hidden;}
+#game:has(.advanced-note1-board) .pad{display:grid!important;grid-template-columns:repeat(9,minmax(0,1fr))!important;gap:4px!important;width:100%!important;max-width:100%!important;margin:0 auto!important;}
+#game:has(.advanced-note1-board) .pad button{min-width:0!important;min-height:48px!important;padding:0 2px!important;font-size:clamp(.9rem,3.2vw,1.5rem)!important;}
+@media(max-width:640px){#game:has(.advanced-note1-board) .pad{grid-template-columns:repeat(9,minmax(0,1fr))!important;gap:3px!important;}#game:has(.advanced-note1-board) .pad button{min-height:44px!important;font-size:clamp(.85rem,5vw,1.25rem)!important;}}
