@@ -261,9 +261,19 @@
       "action": "Mulai wawancara akhir"
     },
     {
-      "title": "Langkah 45: Tantangan Pertama Setelah Diterima Bekerja – Sudoku 9×9",
-      "description": "Selamat, Anda diterima bekerja! Hadapi tantangan pertama Anda setelah bergabung dengan perusahaan.",
-      "action": "Mulai tantangan setelah diterima"
+      "title": "Langkah 45: Teknik Sudoku Tingkat Lanjut (1) — Pelajaran Mentor",
+      "description": "Sorot angka 7, lalu catat empat angka 7 kecil sesuai urutan. Gunakan posisi kandidat untuk menyingkirkan 7 dari sel lain di kolom tersebut.",
+      "action": "Mulai pelajaran"
+    },
+    {
+      "title": "Langkah 46: Teknik Sudoku Tingkat Lanjut (2) — Pelajaran Mentor",
+      "description": "Catat tujuh angka 3 kecil. Bandingkan posisi kandidat di kotak tengah dan kanan, lalu simpulkan 3 pada bagian atas kotak kiri.",
+      "action": "Mulai pelajaran"
+    },
+    {
+      "title": "Langkah 47: Tantangan Pertama Setelah Diterima Bekerja — Sudoku 9×9",
+      "description": "Selamat telah lolos wawancara akhir dan diterima bekerja! Gunakan semua kemampuan untuk menyelesaikan Sudoku yang lebih menantang ini.",
+      "action": "Mulai tantangan"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Ini wawancara kerja terakhir Anda. Selesaikan Sudoku 9×9 ini dengan menggunakan catatan, penyorotan, dan pemeriksaan."
     },
     "ninecombat5": {
-      "title": "Langkah 45: Tantangan Pertama Setelah Diterima Bekerja – Sudoku 9×9",
-      "instruction": "Selamat, Anda diterima bekerja! Hadapi tantangan pertama Anda setelah bergabung dengan perusahaan."
+      "title": "Langkah 47: Tantangan Pertama Setelah Diterima Bekerja — Sudoku 9×9",
+      "instruction": "Selamat telah lolos wawancara akhir dan diterima bekerja! Selesaikan Sudoku penuh dengan menggunakan catatan, sorotan, dan Periksa bila diperlukan. Jawaban salah akan ditandai merah setelah diperiksa."
+    },
+    "advancednote1": {
+      "title": "Langkah 45: Teknik Sudoku Tingkat Lanjut (1)",
+      "instruction": "Sorot 7 yang sudah ada. Catat empat 7 kecil pada sel yang ditentukan secara berurutan. Setelah dua pertama, pikirkan bagaimana keduanya menyingkirkan 7 dari sel lain di kolom itu."
+    },
+    "advancednote2": {
+      "title": "Langkah 46: Teknik Sudoku Tingkat Lanjut (2)",
+      "instruction": "Sorot 3 yang sudah ada. Aktifkan Catatan dan catat tujuh 3 kecil pada sel yang ditentukan. Bandingkan posisi kandidat di kotak 2 dan 3, lalu simpulkan 3 di bagian atas kotak 1."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Pilih kotak kosong pada papan, lalu pilih angka.",
     "題目原有數字不能修改。": "Angka asli pada soal tidak dapat diubah.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "Mode Catatan aktif. Pilih kotak kosong, lalu pilih angka di bawah untuk menambahkan catatan.",
-    "筆記模式已關閉。": "Mode Catatan nonaktif.",
+    "筆記模式已關閉。": "Catatan dimatikan.",
     "已取消所有金色反白。": "Semua sorotan kuning telah dihapus.",
     "目前沒有選取空格，也沒有反金顯示。": "Tidak ada kotak yang dipilih dan tidak ada angka yang disorot.",
     "目前沒有選取空格，也沒有反白區域。": "Tidak ada kotak yang dipilih dan tidak ada area yang disorot.",
@@ -559,6 +577,87 @@
     "第二十五步": "Langkah 25",
     "直排": "kolom",
     "九宮格": "3×3 kotak",
-    "橫排": "baris"
+    "橫排": "baris",
+    "請先按盤面中已有的數字 7 反白。": "Pilih angka 7 yang sudah ada di papan untuk menyorotnya.",
+    "請先按盤面已有的數字 3 反白。": "Pilih angka 3 yang sudah ada di papan untuk menyorotnya.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "Angka 7 disorot. Aktifkan Catatan dan catat 7 kecil di empat sel sasaran secara berurutan.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "Angka 3 disorot. Aktifkan Catatan dan catat 3 kecil di tujuh sel sasaran secara berurutan.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Aktifkan Catatan, lalu pilih 7 di bawah untuk mencatat angka kecil.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Aktifkan Catatan, lalu pilih 3 di bawah untuk mencatat angka kecil.",
+    "請先選取目前指定格。": "Pilih sel sasaran saat ini terlebih dahulu.",
+    "請先開啟筆記，再填入小字 3。": "Aktifkan Catatan terlebih dahulu, lalu masukkan 3 kecil.",
+    "目前指定格請記下小字 3。": "Catat 3 kecil di sel sasaran saat ini.",
+    "請依序完成目前指定格的小字 3。": "Selesaikan catatan kecil 3 di sel sasaran sesuai urutan.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Amati kotak 2 dan 3: kandidat 3 hanya berada di dua sel bawah pada masing-masing kotak, sehingga tiap kotak memiliki dua kemungkinan. Ini memastikan sel sasaran paling atas di kotak 1 adalah 3. Matikan Catatan dan isi jawaban.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Benar! Sel sasaran paling atas di kotak 1 adalah 3. Anda menggunakan batasan posisi kandidat di kotak 2 dan 3 untuk menyimpulkannya!",
+    "請選取第一宮最上方的指定格。": "Pilih sel sasaran paling atas di kotak 1.",
+    "請先關閉筆記，這一步要填入正式答案。": "Matikan Catatan terlebih dahulu; langkah ini memerlukan jawaban akhir.",
+    "推理結果是 3，請填入正式答案 3。": "Hasil deduksi adalah 3. Masukkan 3 sebagai jawaban akhir.",
+    "已清除選取格的筆記。請重新填入小字 3。": "Catatan pada sel yang dipilih dihapus. Masukkan 3 kecil lagi.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Pilih angka 7 yang sudah ada di papan untuk menyorotnya.",
+    "請先按盤面中已有的數字 3 反白。": "Pilih angka 3 yang sudah ada di papan untuk menyorotnya.",
+    "請先按盤面中的 3 反白。": "Pilih angka 3 yang sudah ada di papan untuk menyorotnya.",
+    "請先按盤面中的 7 反白。": "Pilih angka 7 yang sudah ada di papan untuk menyorotnya.",
+    "候選筆記進度 1 / 7": "Progres catatan kandidat 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (1/7).",
+    "候選筆記進度 2 / 7": "Progres catatan kandidat 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (2/7).",
+    "候選筆記進度 3 / 7": "Progres catatan kandidat 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (3/7).",
+    "候選筆記進度 4 / 7": "Progres catatan kandidat 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (4/7).",
+    "候選筆記進度 5 / 7": "Progres catatan kandidat 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (5/7).",
+    "候選筆記進度 6 / 7": "Progres catatan kandidat 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (6/7).",
+    "候選筆記進度 7 / 7": "Progres catatan kandidat 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Progres pelajaran 1/4: selesaikan sel sasaran saat ini.",
+    "教學進度 2 / 4：請完成目前指定格": "Progres pelajaran 2/4: selesaikan sel sasaran saat ini.",
+    "教學進度 3 / 4：請完成目前指定格": "Progres pelajaran 3/4: selesaikan sel sasaran saat ini.",
+    "教學進度 4 / 4：請完成目前指定格": "Progres pelajaran 4/4: selesaikan sel sasaran saat ini.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "Angka 7 disorot. Pilih sel sasaran pertama, aktifkan Catatan, lalu masukkan 7 kecil.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "Angka 7 sudah disorot. Selesaikan empat target catatan secara berurutan.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Pilih sel sasaran pertama, aktifkan Catatan, lalu masukkan 7 kecil.",
+    "請移至下一個指定格，填入小字 7。": "Pindah ke sel sasaran berikutnya dan masukkan 7 kecil.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Setelah memahami bagaimana dua kandidat 7 menyingkirkan 7 dari sel lain di kolom, masukkan 7 kecil di sel sasaran berikutnya.",
+    "請在最後一個指定格填入小字 7。": "Masukkan 7 kecil di sel sasaran terakhir.",
+    "四個指定格的小字 7 全部完成！": "Keempat sel sasaran sudah berisi catatan 7 kecil.",
+    "四個筆記目標完成": "Empat target catatan selesai.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Catatan kecil 7 tersimpan. Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan ({n}/7). Lanjutkan ke sel sasaran berikutnya.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Anda mencatat dua 7 kecil, sehingga sel lain di kolom itu tidak boleh berisi 7. Anggap dua catatan tersebut seolah-olah seluruh kolom sudah disorot untuk 7! Sekarang catat 7 kecil di sel sasaran berikutnya.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Empat target catatan selesai. Matikan Catatan dan lanjutkan penalaran.",
+    "請依序完成目前指定格的小字 7。": "Masukkan 7 kecil pada sel sasaran saat ini sesuai urutan.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Catatan kecil 7 tersimpan ({n}/4). Lanjutkan ke sel sasaran berikutnya.",
+    "已清除選取格的筆記。請重新填入小字 7。": "Catatan pada sel yang dipilih dihapus. Masukkan 7 kecil lagi.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Catatan kecil 7 tersimpan (1/4). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Catatan kecil 7 tersimpan (2/4). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Catatan kecil 7 tersimpan (3/4). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Catatan kecil 7 tersimpan (4/4). Lanjutkan ke sel sasaran berikutnya.",
+    "先按盤面中的 7 反白": "Sorot angka 7 yang sudah ada terlebih dahulu.",
+    "先按盤面中的 3 反白": "Sorot angka 3 yang sudah ada terlebih dahulu.",
+    "利用宮內候選位置推理": "Gunakan posisi kandidat di dalam kotak untuk menyimpulkan jawaban.",
+    "已完成高級技巧（二）": "Teknik tingkat lanjut (2) selesai.",
+    "請按下方 7，記下目前指定格的小字。": "Pilih 7 di bawah untuk mencatat angka kecil di sel sasaran saat ini.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Aktifkan Catatan terlebih dahulu, lalu masukkan 7 kecil di sel sasaran saat ini.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Hebat! Anda menyelesaikan tantangan 90 poin dan lulus Langkah 47: tantangan pertama setelah diterima bekerja!",
+    "教學進度 {n} / 4：請完成目前指定格": "Progres pelajaran {n}/4: selesaikan sel sasaran saat ini.",
+    "候選筆記進度 {n} / 7": "Progres catatan kandidat {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Aktifkan Catatan dan catat 3 kecil di sel sasaran ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (1/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (2/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (3/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (4/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (5/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (6/7). Lanjutkan ke sel sasaran berikutnya.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Catatan kecil 3 tersimpan (7/7). Lanjutkan ke sel sasaran berikutnya.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Amati kotak 2 dan 3: kandidat 3 terbatas pada dua sel bawah di masing-masing kotak. Matikan Catatan dan simpulkan sel sasaran paling atas di kotak 1.",
+    "已完成數字 3 反白，請繼續目前教學。": "Sorotan angka 3 sudah aktif. Lanjutkan pelajaran.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "Angka 3 disorot. Aktifkan Catatan dan selesaikan tujuh sel sasaran secara berurutan.",
+    "第一步：請按盤面已有的數字 3 反白。": "Langkah 1: Pilih angka 3 yang sudah ada di papan untuk menyorotnya.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Amati kotak 2 dan 3: kandidat 3 terbatas pada dua sel bawah di masing-masing kotak. Matikan Catatan dan simpulkan sel sasaran paling atas di kotak 1.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Pilih sel sasaran paling atas di kotak 1 untuk memasukkan jawaban akhir 3.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Matikan Catatan dan pilih 3 di bawah untuk memasukkan jawaban akhir."
   }
 }

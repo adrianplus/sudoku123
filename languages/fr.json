@@ -261,9 +261,19 @@
       "action": "Commencer l’entretien final"
     },
     {
-      "title": "Étape 45 : Premier défi après l’embauche – Sudoku 9×9",
-      "description": "Félicitations pour votre recrutement ! Relevez votre premier défi après votre arrivée dans l’entreprise.",
-      "action": "Commencer le défi après recrutement"
+      "title": "Étape 45 : Technique avancée de sudoku (1) — Leçon du mentor",
+      "description": "Surlignez le 7, puis inscrivez dans l’ordre quatre petits 7 dans les cases ciblées. Utilisez les positions candidates pour éliminer le 7 des autres cases de la colonne.",
+      "action": "Commencer la leçon"
+    },
+    {
+      "title": "Étape 46 : Technique avancée de sudoku (2) — Leçon du mentor",
+      "description": "Inscrivez sept petits 3. Comparez les positions candidates dans les régions centrale et droite, puis déduisez le 3 en haut de la région gauche.",
+      "action": "Commencer la leçon"
+    },
+    {
+      "title": "Étape 47 : Premier défi après l’embauche — Sudoku 9×9",
+      "description": "Félicitations pour avoir réussi l’entretien final et obtenu le poste ! Utilisez toutes vos compétences pour résoudre ce sudoku plus difficile.",
+      "action": "Commencer le défi"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Dernier entretien de l’entreprise. Résolvez ce sudoku 9×9 à l’aide des notes, du surlignage et de la vérification."
     },
     "ninecombat5": {
-      "title": "Étape 45 : Premier défi après l’embauche – Sudoku 9×9",
-      "instruction": "Félicitations pour votre recrutement ! Relevez votre premier défi après votre arrivée dans l’entreprise."
+      "title": "Étape 47 : Premier défi après l’embauche — Sudoku 9×9",
+      "instruction": "Félicitations pour avoir réussi l’entretien final et obtenu le poste ! Complétez toute la grille avec les notes, le surlignage et Vérifier au besoin. Les erreurs seront affichées en rouge après vérification."
+    },
+    "advancednote1": {
+      "title": "Étape 45 : Technique avancée de sudoku (1)",
+      "instruction": "Surlignez un 7 déjà présent. Inscrivez dans l’ordre quatre petits 7 dans les cases ciblées. Après les deux premiers, réfléchissez à la façon dont ils éliminent le 7 des autres cases de la colonne."
+    },
+    "advancednote2": {
+      "title": "Étape 46 : Technique avancée de sudoku (2)",
+      "instruction": "Surlignez un 3 déjà présent. Activez Notes et inscrivez sept petits 3 dans les cases ciblées. Comparez les candidats des régions 2 et 3, puis déduisez le 3 en haut de la région 1."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Touchez une case vide de la grille, puis choisissez un chiffre.",
     "題目原有數字不能修改。": "Les chiffres déjà présents dans l’énoncé ne peuvent pas être modifiés.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "Le mode Notes est activé. Sélectionnez une case vide, puis choisissez un chiffre ci-dessous pour ajouter une note.",
-    "筆記模式已關閉。": "Le mode Notes est désactivé.",
+    "筆記模式已關閉。": "Notes désactivées.",
     "已取消所有金色反白。": "Tous les surlignages dorés ont été effacés.",
     "目前沒有選取空格，也沒有反金顯示。": "Aucune case n’est sélectionnée et aucun chiffre n’est surligné.",
     "目前沒有選取空格，也沒有反白區域。": "Aucune case n’est sélectionnée et aucune zone n’est surlignée.",
@@ -559,6 +577,87 @@
     "第二十五步": "étape 25",
     "直排": "colonne",
     "九宮格": "région 3×3",
-    "橫排": "ligne"
+    "橫排": "ligne",
+    "請先按盤面中已有的數字 7 反白。": "Sélectionnez un 7 déjà présent dans la grille pour le surligner.",
+    "請先按盤面已有的數字 3 反白。": "Sélectionnez un 3 déjà présent dans la grille pour le surligner.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "Le 7 est surligné. Activez Notes et inscrivez un petit 7 dans les quatre cases cibles, dans l’ordre.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "Le 3 est surligné. Activez Notes et inscrivez un petit 3 dans les sept cases cibles, dans l’ordre.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Activez Notes, puis choisissez 7 ci-dessous pour ajouter une note.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Activez Notes, puis choisissez 3 ci-dessous pour ajouter une note.",
+    "請先選取目前指定格。": "Sélectionnez d’abord la case cible actuelle.",
+    "請先開啟筆記，再填入小字 3。": "Activez d’abord Notes, puis saisissez un petit 3.",
+    "目前指定格請記下小字 3。": "Inscrivez un petit 3 dans la case cible actuelle.",
+    "請依序完成目前指定格的小字 3。": "Inscrivez le petit 3 dans la case cible actuelle, dans l’ordre.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Observez les régions 2 et 3 : le candidat 3 est limité aux deux cases du bas dans chacune, soit deux possibilités par région. Cela permet de déterminer que la case cible supérieure de la région 1 vaut 3. Désactivez Notes et saisissez la réponse.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Correct ! La case cible supérieure de la région 1 est 3. Vous avez utilisé les contraintes des candidats dans les régions 2 et 3 !",
+    "請選取第一宮最上方的指定格。": "Sélectionnez la case cible supérieure de la région 1.",
+    "請先關閉筆記，這一步要填入正式答案。": "Désactivez d’abord Notes ; cette étape nécessite la réponse finale.",
+    "推理結果是 3，請填入正式答案 3。": "La déduction est 3. Saisissez 3 comme réponse finale.",
+    "已清除選取格的筆記。請重新填入小字 3。": "La note de la case sélectionnée a été effacée. Inscrivez à nouveau le petit 3.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Sélectionnez un 7 déjà présent dans la grille pour le surligner.",
+    "請先按盤面中已有的數字 3 反白。": "Sélectionnez un 3 déjà présent dans la grille pour le surligner.",
+    "請先按盤面中的 3 反白。": "Sélectionnez un 3 déjà présent dans la grille pour le surligner.",
+    "請先按盤面中的 7 反白。": "Sélectionnez un 7 déjà présent dans la grille pour le surligner.",
+    "候選筆記進度 1 / 7": "Progression des notes candidates 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (1/7).",
+    "候選筆記進度 2 / 7": "Progression des notes candidates 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (2/7).",
+    "候選筆記進度 3 / 7": "Progression des notes candidates 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (3/7).",
+    "候選筆記進度 4 / 7": "Progression des notes candidates 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (4/7).",
+    "候選筆記進度 5 / 7": "Progression des notes candidates 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (5/7).",
+    "候選筆記進度 6 / 7": "Progression des notes candidates 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (6/7).",
+    "候選筆記進度 7 / 7": "Progression des notes candidates 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Progression de la leçon 1/4 : complétez la case cible actuelle.",
+    "教學進度 2 / 4：請完成目前指定格": "Progression de la leçon 2/4 : complétez la case cible actuelle.",
+    "教學進度 3 / 4：請完成目前指定格": "Progression de la leçon 3/4 : complétez la case cible actuelle.",
+    "教學進度 4 / 4：請完成目前指定格": "Progression de la leçon 4/4 : complétez la case cible actuelle.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "Le 7 est surligné. Sélectionnez la première case cible, activez Notes et inscrivez un petit 7.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "Le 7 est déjà surligné. Complétez les quatre cases de notes dans l’ordre.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Sélectionnez la première case cible, activez Notes et inscrivez un petit 7.",
+    "請移至下一個指定格，填入小字 7。": "Passez à la case cible suivante et inscrivez un petit 7.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Après avoir compris comment les deux 7 candidats excluent le 7 des autres cases de la colonne, inscrivez un petit 7 dans la case cible suivante.",
+    "請在最後一個指定格填入小字 7。": "Inscrivez un petit 7 dans la dernière case cible.",
+    "四個指定格的小字 7 全部完成！": "Les quatre cases cibles contiennent le petit 7 !",
+    "四個筆記目標完成": "Quatre objectifs de notes terminés.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Petit 7 enregistré. Passez à la case cible suivante.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Petit 3 enregistré ({n}/7). Passez à la case cible suivante.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Vous avez inscrit deux petits 7 : aucune autre case de cette colonne ne peut contenir 7. Imaginez que ces deux notes surlignent toute la colonne pour le 7 ! Inscrivez maintenant un petit 7 dans la case cible suivante.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Les quatre objectifs de notes sont terminés. Désactivez Notes et poursuivez le raisonnement.",
+    "請依序完成目前指定格的小字 7。": "Inscrivez le petit 7 dans la case cible actuelle, dans l’ordre.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Petit 7 enregistré ({n}/4). Passez à la case cible suivante.",
+    "已清除選取格的筆記。請重新填入小字 7。": "La note de la case sélectionnée a été effacée. Inscrivez à nouveau le petit 7.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Petit 7 enregistré (1/4). Passez à la case cible suivante.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Petit 7 enregistré (2/4). Passez à la case cible suivante.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Petit 7 enregistré (3/4). Passez à la case cible suivante.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Petit 7 enregistré (4/4). Passez à la case cible suivante.",
+    "先按盤面中的 7 反白": "Surlignez d’abord un 7 déjà présent.",
+    "先按盤面中的 3 反白": "Surlignez d’abord un 3 déjà présent.",
+    "利用宮內候選位置推理": "Déduisez la réponse à partir des positions candidates dans les régions.",
+    "已完成高級技巧（二）": "Technique avancée (2) terminée.",
+    "請按下方 7，記下目前指定格的小字。": "Choisissez 7 ci-dessous pour inscrire la note dans la case cible actuelle.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Activez d’abord Notes, puis inscrivez un petit 7 dans la case cible actuelle.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Bravo ! Vous avez terminé le défi de difficulté 90 et réussi l’étape 47 : le premier défi après l’embauche !",
+    "教學進度 {n} / 4：請完成目前指定格": "Progression de la leçon {n}/4 : complétez la case cible actuelle.",
+    "候選筆記進度 {n} / 7": "Progression des notes candidates {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Activez Notes et inscrivez un petit 3 dans la case cible ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Petit 3 enregistré (1/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Petit 3 enregistré (2/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Petit 3 enregistré (3/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Petit 3 enregistré (4/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Petit 3 enregistré (5/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Petit 3 enregistré (6/7). Passez à la case cible suivante.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Petit 3 enregistré (7/7). Passez à la case cible suivante.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Observez les régions 2 et 3 : le candidat 3 est limité aux deux cases du bas de chacune. Désactivez Notes et déduisez la case cible supérieure de la région 1.",
+    "已完成數字 3 反白，請繼續目前教學。": "Le 3 est déjà surligné. Continuez la leçon.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "Le 3 est surligné. Activez Notes et complétez les sept cases cibles dans l’ordre.",
+    "第一步：請按盤面已有的數字 3 反白。": "Étape 1 : sélectionnez un 3 déjà présent pour le surligner.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Observez les régions 2 et 3 : le candidat 3 est limité aux deux cases du bas de chacune. Désactivez Notes et déduisez la case cible supérieure de la région 1.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Sélectionnez la case cible supérieure de la région 1 pour saisir la réponse finale 3.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Désactivez Notes et choisissez 3 ci-dessous pour saisir la réponse finale."
   }
 }

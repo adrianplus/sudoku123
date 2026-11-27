@@ -600,13 +600,13 @@ function render(){
     const notes=state.notes[key]||[];const mini=document.createElement("div");mini.className="pencil-mini-grid nine-pencil-mini-grid";for(let n=1;n<=9;n++){const sp=document.createElement("span");sp.className="pencil-note"+(notes.includes(n)?" filled":"");sp.textContent=notes.includes(n)?String(n):"";mini.appendChild(sp);}cell.appendChild(mini);if(notes.length)cell.classList.add("has-note");
     if(state.stage===targetIndex+1)cell.classList.add("target-current");
     cell.tabIndex=0;cell.setAttribute("role","button");cell.setAttribute("aria-label",`目標${targets[targetIndex].label}，第${r+1}列第${c+1}欄`);
-    cell.addEventListener("click",()=>{if(state.stage===0){say("請先按盤面中已有的數字 7，啟動反白。","bad");return;}if(state.stage!==targetIndex+1){say(`請依順序完成目前的「${targets[Math.max(0,state.stage-1)].label}」目標格。`,`bad`);return;}selectedCell=key;render();say(noteMode?`已選取「${targets[targetIndex].label}」。請按下方 7，記下小字。`:`請先按「筆記」開啟，再在「${targets[targetIndex].label}」填入小字 7。`,"good");});
+    cell.addEventListener("click",()=>{if(state.stage===0){say("請先按盤面中已有的數字 7，啟動反白。","bad");return;}if(state.stage!==targetIndex+1){say("請依序完成目前指定格的小字 7。","bad");return;}selectedCell=key;render();say(noteMode?"請按下方 7，記下目前指定格的小字。":"請先按「筆記」開啟，再在目前指定格填入小字 7。","good");});
    }else if(affected.has(key)){cell.classList.add("scan-highlight");}
    if(selectedCell===key)cell.classList.add("selected");grid.appendChild(cell);
   }));
-  const instructions=["第一步：請按盤面中已有的數字 7，啟動反白。","第二步：選取第一個指定格，按「筆記」並填入小字 7。","第三步：移到下一個指定格，填入小字 7。","理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。","請在最後一個指定格填入小字 7。","四個目標格的小字 7 全部完成！"];
+  const instructions=["請先按盤面中已有的數字 7，啟動反白。","請選取第一個指定格，開啟筆記並填入小字 7。","請移至下一個指定格，填入小字 7。","理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。","請在最後一個指定格填入小字 7。","四個指定格的小字 7 全部完成！"];
   setInstruction(instructions[Math.min(state.stage,5)]);
-  setQuestion(state.stage===0?"先按盤面中的 7 反白":state.stage<=4?`教學進度 ${state.stage} / 4：請完成目前指定格`:"四個筆記目標完成");
+  setQuestion(state.stage===0?"請先按盤面中已有的數字 7 反白。":state.stage<=4?`教學進度 ${state.stage} / 4：請完成目前指定格`:"四個筆記目標完成");
   const nb=$("note-mode"),cb=$("clear-cell");nb.classList.toggle("active",noteMode);nb.setAttribute("aria-pressed",String(noteMode));nb.dataset.state=noteMode?"ON":"OFF";cb.disabled=selectedCell===null;
   return;
  }
@@ -1171,8 +1171,8 @@ function answer(n){if(answered)return;
   if(n!==7){say("這一步請在指定格填入小字 7。","bad");return;}
   state.notes[key]=[7];state.stage++;selectedCell=state.stage<5?`${targets[state.stage-1].r},${targets[state.stage-1].c}`:null;render();
   if(state.stage===3){say("你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。","good");}
-  else if(state.stage===5){answered=true;document.querySelectorAll(".pad button").forEach(b=>b.disabled=true);hint.disabled=true;say("四個指定格都已完成筆記 7。你已理解利用候選位置排除其他格子的高級技巧！","good");timer=setTimeout(()=>complete(),900);}
-  else say("小字 7 已記錄。請繼續下一個指定格。","good");
+  else if(state.stage===5){answered=true;document.querySelectorAll(".pad button").forEach(b=>b.disabled=true);hint.disabled=true;say("已完成四個筆記目標，請關閉筆記並繼續推理。","good");timer=setTimeout(()=>complete(),900);}
+  else say(`小字 7 已記錄（${state.stage}/4）。請繼續下一個指定格。`,`good`);
   return;
  }
 if(current&&(current.mode==="ninecombat1"||current.mode==="ninecombat2"||current.mode==="ninecombat3"||current.mode==="ninecombat4"||current.mode==="ninecombat75"||current.mode==="ninecombat80"||current.mode==="ninecombat5")){

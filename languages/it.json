@@ -261,9 +261,19 @@
       "action": "Inizia colloquio finale"
     },
     {
-      "title": "Passaggio 45: Prima sfida dopo l’assunzione — Sudoku 9×9",
-      "description": "Congratulazioni per l’assunzione! Affronta la tua prima sfida in azienda.",
-      "action": "Inizia sfida dopo l’assunzione"
+      "title": "Passo 45: Tecnica avanzata di Sudoku (1) — Lezione del mentore",
+      "description": "Evidenzia il 7, poi registra in ordine quattro piccoli 7 nelle celle indicate. Usa le posizioni candidate per escludere il 7 dal resto della colonna.",
+      "action": "Inizia la lezione"
+    },
+    {
+      "title": "Passo 46: Tecnica avanzata di Sudoku (2) — Lezione del mentore",
+      "description": "Annota sette piccoli 3. Confronta le posizioni candidate nei riquadri centrale e destro, poi deduci il 3 nella parte superiore del riquadro sinistro.",
+      "action": "Inizia la lezione"
+    },
+    {
+      "title": "Passo 47: Prima sfida dopo l’assunzione — Sudoku 9×9",
+      "description": "Congratulazioni per aver superato il colloquio finale ed essere stato assunto! Usa tutte le tue abilità per completare questo Sudoku più impegnativo.",
+      "action": "Inizia la sfida"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Il tuo colloquio finale. Completa questo Sudoku 9×9 usando annotazioni, evidenziazione e controllo."
     },
     "ninecombat5": {
-      "title": "Passaggio 45: Prima sfida dopo l’assunzione — Sudoku 9×9",
-      "instruction": "Congratulazioni per l’assunzione! Affronta la tua prima sfida in azienda."
+      "title": "Passo 47: Prima sfida dopo l’assunzione — Sudoku 9×9",
+      "instruction": "Congratulazioni per aver superato il colloquio finale ed essere stato assunto! Completa il Sudoku usando note, evidenziazione e controllo quando necessario. Dopo il controllo, gli errori appariranno in rosso."
+    },
+    "advancednote1": {
+      "title": "Passo 45: Tecnica avanzata di Sudoku (1)",
+      "instruction": "Evidenzia un 7 già presente. Registra in ordine quattro piccoli 7 nelle celle indicate. Dopo i primi due, osserva come escludono il 7 dalle altre celle della colonna."
+    },
+    "advancednote2": {
+      "title": "Passo 46: Tecnica avanzata di Sudoku (2)",
+      "instruction": "Evidenzia un 3 già presente. Attiva le Note e registra sette piccoli 3 nelle celle indicate. Confronta le posizioni candidate nei riquadri 2 e 3, poi deduci il 3 in alto nel riquadro 1."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Tocca prima una casella vuota sulla griglia, poi scegli un numero.",
     "題目原有數字不能修改。": "I numeri iniziali del puzzle non possono essere modificati.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "La modalità Annotazioni è attiva. Seleziona una casella vuota, poi scegli un numero in basso per aggiungere una nota.",
-    "筆記模式已關閉。": "La modalità Annotazioni è disattivata.",
+    "筆記模式已關閉。": "Note disattivate.",
     "已取消所有金色反白。": "Tutta l’evidenziazione dorata è stata rimossa.",
     "目前沒有選取空格，也沒有反金顯示。": "Non è selezionata alcuna casella e non ci sono numeri evidenziati.",
     "目前沒有選取空格，也沒有反白區域。": "Non è selezionata alcuna casella e non ci sono aree evidenziate.",
@@ -559,6 +577,87 @@
     "第二十五步": "Passaggio 25",
     "直排": "colonna",
     "九宮格": "riquadro 3×3",
-    "橫排": "riga"
+    "橫排": "riga",
+    "請先按盤面中已有的數字 7 反白。": "Seleziona un 7 già presente nella griglia per evidenziarlo.",
+    "請先按盤面已有的數字 3 反白。": "Seleziona un 3 già presente nella griglia per evidenziarlo.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "Il 7 è evidenziato. Attiva Note e registra un piccolo 7 nelle quattro celle obiettivo, in ordine.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "Il 3 è evidenziato. Attiva Note e registra un piccolo 3 nelle sette celle obiettivo, in ordine.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Attiva Note, poi seleziona 7 in basso per aggiungere una nota.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Attiva Note, poi seleziona 3 in basso per aggiungere una nota.",
+    "請先選取目前指定格。": "Seleziona prima la cella obiettivo corrente.",
+    "請先開啟筆記，再填入小字 3。": "Attiva prima Note, poi inserisci un piccolo 3.",
+    "目前指定格請記下小字 3。": "Registra un piccolo 3 nella cella obiettivo corrente.",
+    "請依序完成目前指定格的小字 3。": "Completa in ordine la nota 3 nella cella obiettivo.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Osserva i riquadri 2 e 3: il candidato 3 è limitato alle due celle inferiori in ciascun riquadro, con due possibilità per ciascuno. Questo permette di determinare che la cella superiore del riquadro 1 è 3. Disattiva Note e inserisci la risposta.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Corretto! La cella obiettivo in alto nel riquadro 1 è 3. Hai usato i vincoli delle posizioni candidate nei riquadri 2 e 3!",
+    "請選取第一宮最上方的指定格。": "Seleziona la cella obiettivo superiore del riquadro 1.",
+    "請先關閉筆記，這一步要填入正式答案。": "Disattiva prima Note: in questo passaggio devi inserire la risposta definitiva.",
+    "推理結果是 3，請填入正式答案 3。": "La deduzione è 3. Inserisci 3 come risposta definitiva.",
+    "已清除選取格的筆記。請重新填入小字 3。": "La nota della cella selezionata è stata cancellata. Inserisci di nuovo il piccolo 3.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Seleziona un 7 già presente nella griglia per evidenziarlo.",
+    "請先按盤面中已有的數字 3 反白。": "Seleziona un 3 già presente nella griglia per evidenziarlo.",
+    "請先按盤面中的 3 反白。": "Seleziona un 3 già presente nella griglia per evidenziarlo.",
+    "請先按盤面中的 7 反白。": "Seleziona un 7 già presente nella griglia per evidenziarlo.",
+    "候選筆記進度 1 / 7": "Progressi note candidate 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (1/7).",
+    "候選筆記進度 2 / 7": "Progressi note candidate 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (2/7).",
+    "候選筆記進度 3 / 7": "Progressi note candidate 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (3/7).",
+    "候選筆記進度 4 / 7": "Progressi note candidate 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (4/7).",
+    "候選筆記進度 5 / 7": "Progressi note candidate 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (5/7).",
+    "候選筆記進度 6 / 7": "Progressi note candidate 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (6/7).",
+    "候選筆記進度 7 / 7": "Progressi note candidate 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Avanzamento lezione 1/4: completa la cella obiettivo corrente.",
+    "教學進度 2 / 4：請完成目前指定格": "Avanzamento lezione 2/4: completa la cella obiettivo corrente.",
+    "教學進度 3 / 4：請完成目前指定格": "Avanzamento lezione 3/4: completa la cella obiettivo corrente.",
+    "教學進度 4 / 4：請完成目前指定格": "Avanzamento lezione 4/4: completa la cella obiettivo corrente.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "Il 7 è evidenziato. Seleziona la prima cella obiettivo, attiva Note e inserisci un piccolo 7.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "Il 7 è già evidenziato. Completa i quattro obiettivi di annotazione in ordine.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Seleziona la prima cella obiettivo, attiva Note e inserisci un piccolo 7.",
+    "請移至下一個指定格，填入小字 7。": "Passa alla cella obiettivo successiva e inserisci un piccolo 7.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Dopo aver compreso come i due 7 candidati escludono il 7 dalle altre celle della colonna, inserisci un piccolo 7 nella prossima cella obiettivo.",
+    "請在最後一個指定格填入小字 7。": "Inserisci un piccolo 7 nell’ultima cella obiettivo.",
+    "四個指定格的小字 7 全部完成！": "Tutte e quattro le celle obiettivo contengono il piccolo 7!",
+    "四個筆記目標完成": "Quattro obiettivi di annotazione completati.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Piccolo 7 registrato. Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Piccolo 3 registrato ({n}/7). Continua con la prossima cella obiettivo.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Hai annotato due piccoli 7, quindi nessun’altra cella della colonna può contenere 7. Considera quei due appunti come se l’intera colonna fosse evidenziata per il 7! Ora inserisci un piccolo 7 nella prossima cella obiettivo.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Tutti e quattro gli obiettivi di annotazione sono completati. Disattiva Note e continua a ragionare.",
+    "請依序完成目前指定格的小字 7。": "Inserisci in ordine il piccolo 7 nella cella obiettivo corrente.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Piccolo 7 registrato ({n}/4). Continua con la prossima cella obiettivo.",
+    "已清除選取格的筆記。請重新填入小字 7。": "La nota della cella selezionata è stata cancellata. Inserisci di nuovo il piccolo 7.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Piccolo 7 registrato (1/4). Continua con la prossima cella obiettivo.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Piccolo 7 registrato (2/4). Continua con la prossima cella obiettivo.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Piccolo 7 registrato (3/4). Continua con la prossima cella obiettivo.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Piccolo 7 registrato (4/4). Continua con la prossima cella obiettivo.",
+    "先按盤面中的 7 反白": "Evidenzia prima un 7 già presente.",
+    "先按盤面中的 3 反白": "Evidenzia prima un 3 già presente.",
+    "利用宮內候選位置推理": "Usa le posizioni candidate nei riquadri per dedurre la risposta.",
+    "已完成高級技巧（二）": "Tecnica avanzata (2) completata.",
+    "請按下方 7，記下目前指定格的小字。": "Seleziona 7 in basso per annotare nella cella obiettivo corrente.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Attiva prima Note, poi inserisci un piccolo 7 nella cella obiettivo corrente.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Ottimo! Hai completato la sfida da 90 punti e superato il Passo 47: la prima sfida dopo l’assunzione!",
+    "教學進度 {n} / 4：請完成目前指定格": "Avanzamento lezione {n}/4: completa la cella obiettivo corrente.",
+    "候選筆記進度 {n} / 7": "Progressi note candidate {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Attiva Note e registra un piccolo 3 nella cella obiettivo ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Piccolo 3 registrato (1/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Piccolo 3 registrato (2/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Piccolo 3 registrato (3/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Piccolo 3 registrato (4/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Piccolo 3 registrato (5/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Piccolo 3 registrato (6/7). Continua con la prossima cella obiettivo.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Piccolo 3 registrato (7/7). Continua con la prossima cella obiettivo.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Osserva i riquadri 2 e 3: il candidato 3 è limitato alle due celle inferiori di ciascuno. Disattiva Note e deduci la cella obiettivo superiore del riquadro 1.",
+    "已完成數字 3 反白，請繼續目前教學。": "Il 3 è già evidenziato. Continua la lezione.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "Il 3 è evidenziato. Attiva Note e completa le sette celle obiettivo in ordine.",
+    "第一步：請按盤面已有的數字 3 反白。": "Passaggio 1: seleziona un 3 già presente per evidenziarlo.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Osserva i riquadri 2 e 3: il candidato 3 è limitato alle due celle inferiori di ciascuno. Disattiva Note e deduci la cella obiettivo superiore del riquadro 1.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Seleziona la cella obiettivo superiore del riquadro 1 per inserire la risposta finale 3.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Disattiva Note e seleziona 3 in basso per inserire la risposta definitiva."
   }
 }

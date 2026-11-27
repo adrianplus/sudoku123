@@ -261,9 +261,19 @@
       "action": "Alıştırmaya başla"
     },
     {
-      "title": "45. Adım: İşe alındıktan sonraki mücadele",
-      "description": "İşe alındıktan sonraki son mücadeleyi geçin.",
-      "action": "Alıştırmaya başla"
+      "title": "Adım 45: İleri Sudoku Tekniği (1) — Mentor Dersi",
+      "description": "7’yi vurgulayın, ardından belirtilen dört hücreye sırayla küçük 7 notları yazın. Aday konumları kullanarak aynı sütunun diğer hücrelerinden 7’yi eleyin.",
+      "action": "Derse başla"
+    },
+    {
+      "title": "Adım 46: İleri Sudoku Tekniği (2) — Mentor Dersi",
+      "description": "Yedi küçük 3 notu yazın. Orta ve sağ kutulardaki aday konumları karşılaştırın, ardından sol kutunun üst kısmındaki 3’ü çıkarın.",
+      "action": "Derse başla"
+    },
+    {
+      "title": "Adım 47: İşe Alındıktan Sonraki İlk Görev — 9×9 Sudoku",
+      "description": "Son görüşmeyi geçip işe alınmanız kutlu olsun! Daha zor olan bu Sudoku’yu tamamlamak için tüm becerilerinizi kullanın.",
+      "action": "Göreve başla"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Son mülakatı tamamlayın."
     },
     "ninecombat5": {
-      "title": "45. Adım: İşe alındıktan sonraki mücadele",
-      "instruction": "İşe alındıktan sonraki mücadeleyi geçin."
+      "title": "Adım 47: İşe Alındıktan Sonraki İlk Görev — 9×9 Sudoku",
+      "instruction": "Son görüşmeyi geçip işe alınmanız kutlu olsun! Notları, vurgulamayı ve gerektiğinde Kontrol işlevini kullanarak tüm Sudoku’yu tamamlayın. Kontrol sonrası yanlışlar kırmızı gösterilir."
+    },
+    "advancednote1": {
+      "title": "Adım 45: İleri Sudoku Tekniği (1)",
+      "instruction": "Tahtada bulunan bir 7’yi vurgulayın. Belirtilen dört hücreye sırayla küçük 7 notları yazın. İlk ikisinden sonra bunların sütunun geri kalanından 7’yi nasıl elediğini düşünün."
+    },
+    "advancednote2": {
+      "title": "Adım 46: İleri Sudoku Tekniği (2)",
+      "instruction": "Tahtada bulunan bir 3’ü vurgulayın. Notları açın ve belirtilen yedi hücreye küçük 3 yazın. 2. ve 3. kutulardaki aday konumları karşılaştırıp 1. kutunun üstündeki 3’ü çıkarın."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Önce tablodaki boş hücreyi, ardından bir sayıyı seçin.",
     "題目原有數字不能修改。": "Başlangıçta verilen sayılar değiştirilemez.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "Not modu açık. Boş hücreyi seçin ve aşağıdan bir sayı seçerek not ekleyin.",
-    "筆記模式已關閉。": "Not modu kapalı.",
+    "筆記模式已關閉。": "Notlar kapalı.",
     "已取消所有金色反白。": "Tüm sarı vurgular temizlendi.",
     "目前沒有選取空格，也沒有反金顯示。": "Seçili hücre yok ve sayı vurgulaması etkin değil.",
     "目前沒有選取空格，也沒有反白區域。": "Seçili hücre yok ve vurgulanmış bir bölge bulunmuyor.",
@@ -559,6 +577,87 @@
     "第二十五步": "25. Adım",
     "直排": "sütun",
     "九宮格": "3×3 kutu",
-    "橫排": "satır"
+    "橫排": "satır",
+    "請先按盤面中已有的數字 7 反白。": "Tahtada bulunan bir 7’yi seçerek vurgulayın.",
+    "請先按盤面已有的數字 3 反白。": "Tahtada bulunan bir 3’ü seçerek vurgulayın.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "7 vurgulandı. Notları açın ve sırayla dört hedef hücreye küçük 7 yazın.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "3 vurgulandı. Notları açın ve sırayla yedi hedef hücreye küçük 3 yazın.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Notları açın, ardından küçük not eklemek için aşağıdaki 7’yi seçin.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Notları açın, ardından küçük not eklemek için aşağıdaki 3’ü seçin.",
+    "請先選取目前指定格。": "Önce mevcut hedef hücreyi seçin.",
+    "請先開啟筆記，再填入小字 3。": "Önce Notları açın, ardından küçük 3 girin.",
+    "目前指定格請記下小字 3。": "Mevcut hedef hücreye küçük 3 yazın.",
+    "請依序完成目前指定格的小字 3。": "Sırayla mevcut hedef hücreye küçük 3 notunu yazın.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "2. ve 3. kutuları inceleyin: aday 3 her kutunun alt iki hücresinde sınırlıdır; her kutuda iki olasılık vardır. Böylece 1. kutunun üst hedef hücresinin 3 olduğu belirlenir. Notları kapatıp cevabı girin.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Doğru! 1. kutunun üst hedef hücresi 3’tür. 2. ve 3. kutulardaki aday konum kısıtlarını kullanarak sonuca ulaştınız!",
+    "請選取第一宮最上方的指定格。": "1. kutunun üst hedef hücresini seçin.",
+    "請先關閉筆記，這一步要填入正式答案。": "Önce Notları kapatın; bu adımda kesin cevabı girmelisiniz.",
+    "推理結果是 3，請填入正式答案 3。": "Çıkarım 3’tür. Kesin cevap olarak 3 girin.",
+    "已清除選取格的筆記。請重新填入小字 3。": "Seçili hücredeki not silindi. Küçük 3’ü yeniden yazın.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Tahtada bulunan bir 7’yi seçerek vurgulayın.",
+    "請先按盤面中已有的數字 3 反白。": "Tahtada bulunan bir 3’ü seçerek vurgulayın.",
+    "請先按盤面中的 3 反白。": "Tahtada bulunan bir 3’ü seçerek vurgulayın.",
+    "請先按盤面中的 7 反白。": "Tahtada bulunan bir 7’yi seçerek vurgulayın.",
+    "候選筆記進度 1 / 7": "Aday notları ilerlemesi 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (1/7).",
+    "候選筆記進度 2 / 7": "Aday notları ilerlemesi 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (2/7).",
+    "候選筆記進度 3 / 7": "Aday notları ilerlemesi 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (3/7).",
+    "候選筆記進度 4 / 7": "Aday notları ilerlemesi 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (4/7).",
+    "候選筆記進度 5 / 7": "Aday notları ilerlemesi 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (5/7).",
+    "候選筆記進度 6 / 7": "Aday notları ilerlemesi 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (6/7).",
+    "候選筆記進度 7 / 7": "Aday notları ilerlemesi 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Notları açın ve hedef hücreye küçük 3 yazın (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Ders ilerlemesi 1/4: mevcut hedef hücreyi tamamlayın.",
+    "教學進度 2 / 4：請完成目前指定格": "Ders ilerlemesi 2/4: mevcut hedef hücreyi tamamlayın.",
+    "教學進度 3 / 4：請完成目前指定格": "Ders ilerlemesi 3/4: mevcut hedef hücreyi tamamlayın.",
+    "教學進度 4 / 4：請完成目前指定格": "Ders ilerlemesi 4/4: mevcut hedef hücreyi tamamlayın.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "7 vurgulandı. İlk hedef hücreyi seçin, Notları açın ve küçük 7 girin.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "7 zaten vurgulandı. Dört not hedefini sırayla tamamlayın.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "İlk hedef hücreyi seçin, Notları açın ve küçük 7 girin.",
+    "請移至下一個指定格，填入小字 7。": "Sonraki hedef hücreye geçin ve küçük 7 girin.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "İki aday 7’nin sütundaki diğer hücrelerden 7’yi nasıl elediğini anladıktan sonra sonraki hedef hücreye küçük 7 yazın.",
+    "請在最後一個指定格填入小字 7。": "Son hedef hücreye küçük 7 yazın.",
+    "四個指定格的小字 7 全部完成！": "Dört hedef hücreye de küçük 7 yazıldı!",
+    "四個筆記目標完成": "Dört not hedefi tamamlandı.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Küçük 7 kaydedildi. Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi ({n}/7). Sonraki hedef hücreye geçin.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "İki küçük 7 not ettiniz; bu nedenle sütundaki başka hiçbir hücrede 7 olamaz. Bu iki notu, tüm sütun 7 için vurgulanmış gibi düşünün! Şimdi sonraki hedef hücreye küçük 7 yazın.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Dört not hedefi tamamlandı. Notları kapatıp akıl yürütmeye devam edin.",
+    "請依序完成目前指定格的小字 7。": "Sırayla mevcut hedef hücreye küçük 7 yazın.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Küçük 7 kaydedildi ({n}/4). Sonraki hedef hücreye geçin.",
+    "已清除選取格的筆記。請重新填入小字 7。": "Seçili hücredeki not silindi. Küçük 7’yi yeniden yazın.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Küçük 7 kaydedildi (1/4). Sonraki hedef hücreye geçin.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Küçük 7 kaydedildi (2/4). Sonraki hedef hücreye geçin.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Küçük 7 kaydedildi (3/4). Sonraki hedef hücreye geçin.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Küçük 7 kaydedildi (4/4). Sonraki hedef hücreye geçin.",
+    "先按盤面中的 7 反白": "Önce mevcut bir 7’yi vurgulayın.",
+    "先按盤面中的 3 反白": "Önce mevcut bir 3’ü vurgulayın.",
+    "利用宮內候選位置推理": "Kutular içindeki aday konumlarını kullanarak cevabı çıkarın.",
+    "已完成高級技巧（二）": "İleri teknik (2) tamamlandı.",
+    "請按下方 7，記下目前指定格的小字。": "Mevcut hedef hücreye not yazmak için aşağıdaki 7’yi seçin.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Önce Notları açın, ardından mevcut hedef hücreye küçük 7 girin.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Harika! 90 zorluk puanlı görevi tamamladınız ve Adım 47’yi geçtiniz: işe alındıktan sonraki ilk görev!",
+    "教學進度 {n} / 4：請完成目前指定格": "Ders ilerlemesi {n}/4: mevcut hedef hücreyi tamamlayın.",
+    "候選筆記進度 {n} / 7": "Aday notları ilerlemesi {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Notları açın ve hedef hücreye küçük 3 yazın ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (1/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (2/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (3/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (4/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (5/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (6/7). Sonraki hedef hücreye geçin.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Küçük 3 kaydedildi (7/7). Sonraki hedef hücreye geçin.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "2. ve 3. kutuları inceleyin: aday 3 her kutunun alt iki hücresinde sınırlıdır. Notları kapatın ve 1. kutunun üst hedef hücresini çıkarın.",
+    "已完成數字 3 反白，請繼續目前教學。": "3 zaten vurgulandı. Derse devam edin.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "3 vurgulandı. Notları açın ve yedi hedef hücreyi sırayla tamamlayın.",
+    "第一步：請按盤面已有的數字 3 反白。": "Adım 1: Tahtada bulunan bir 3’ü seçerek vurgulayın.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "2. ve 3. kutuları inceleyin: aday 3 her kutunun alt iki hücresinde sınırlıdır. Notları kapatın ve 1. kutunun üst hedef hücresini çıkarın.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "1. kutunun üst hedef hücresini seçip kesin cevap 3’ü girin.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Notları kapatın ve kesin cevabı girmek için aşağıdaki 3’ü seçin."
   }
 }

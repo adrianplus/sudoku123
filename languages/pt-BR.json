@@ -261,9 +261,19 @@
       "action": "Começar entrevista final"
     },
     {
-      "title": "Etapa 45: Primeiro desafio após a contratação – Sudoku 9×9",
-      "description": "Parabéns pela contratação! Encare seu primeiro desafio depois de entrar na empresa.",
-      "action": "Começar desafio após a contratação"
+      "title": "Etapa 45: Técnica avançada de Sudoku (1) — Lição do mentor",
+      "description": "Destaque o 7 e registre, em ordem, quatro 7 pequenos nas casas indicadas. Use as posições candidatas para eliminar o 7 das demais casas da coluna.",
+      "action": "Começar lição"
+    },
+    {
+      "title": "Etapa 46: Técnica avançada de Sudoku (2) — Lição do mentor",
+      "description": "Registre sete 3 pequenos. Compare as posições candidatas nos blocos central e direito e deduza o 3 na parte superior do bloco esquerdo.",
+      "action": "Começar lição"
+    },
+    {
+      "title": "Etapa 47: Primeiro desafio após a contratação — Sudoku 9×9",
+      "description": "Parabéns por passar na entrevista final e ser contratado! Use todas as suas habilidades para completar este Sudoku mais desafiador.",
+      "action": "Começar desafio"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Entrevista final na empresa. Complete este Sudoku 9×9 usando anotações, destaques e conferência."
     },
     "ninecombat5": {
-      "title": "Etapa 45: Primeiro desafio após a contratação – Sudoku 9×9",
-      "instruction": "Parabéns pela contratação! Encare seu primeiro desafio depois de entrar na empresa."
+      "title": "Etapa 47: Primeiro desafio após a contratação — Sudoku 9×9",
+      "instruction": "Parabéns por passar na entrevista final e ser contratado! Complete todo o Sudoku usando anotações, destaque e Conferir quando necessário. Os erros aparecerão em vermelho após a conferência."
+    },
+    "advancednote1": {
+      "title": "Etapa 45: Técnica avançada de Sudoku (1)",
+      "instruction": "Destaque um 7 já existente. Registre quatro 7 pequenos nas casas indicadas, em ordem. Depois dos dois primeiros, pense como eles eliminam o 7 das demais casas da coluna."
+    },
+    "advancednote2": {
+      "title": "Etapa 46: Técnica avançada de Sudoku (2)",
+      "instruction": "Destaque um 3 já existente. Ative Anotações e registre sete 3 pequenos nas casas indicadas. Compare as posições candidatas nos blocos 2 e 3 e deduza o 3 na parte superior do bloco 1."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Toque em uma casa vazia do tabuleiro e escolha um número.",
     "題目原有數字不能修改。": "Os números originais do exercício não podem ser alterados.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "O modo Anotações está ativado. Selecione uma casa vazia e escolha um número abaixo para adicionar uma anotação.",
-    "筆記模式已關閉。": "O modo Anotações está desativado.",
+    "筆記模式已關閉。": "Anotações desativadas.",
     "已取消所有金色反白。": "Todos os destaques dourados foram removidos.",
     "目前沒有選取空格，也沒有反金顯示。": "Nenhuma casa está selecionada e nenhum número está destacado.",
     "目前沒有選取空格，也沒有反白區域。": "Nenhuma casa está selecionada e nenhuma área está destacada.",
@@ -559,6 +577,87 @@
     "第二十五步": "etapa 25",
     "直排": "coluna",
     "九宮格": "bloco 3×3",
-    "橫排": "linha"
+    "橫排": "linha",
+    "請先按盤面中已有的數字 7 反白。": "Selecione um 7 existente na grade para destacá-lo.",
+    "請先按盤面已有的數字 3 反白。": "Selecione um 3 existente na grade para destacá-lo.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "O 7 está destacado. Ative Anotações e registre um 7 pequeno nas quatro casas-alvo, em ordem.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "O 3 está destacado. Ative Anotações e registre um 3 pequeno nas sete casas-alvo, em ordem.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Ative Anotações e selecione 7 abaixo para registrar uma anotação.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Ative Anotações e selecione 3 abaixo para registrar uma anotação.",
+    "請先選取目前指定格。": "Selecione primeiro a casa-alvo atual.",
+    "請先開啟筆記，再填入小字 3。": "Ative Anotações primeiro e depois insira um 3 pequeno.",
+    "目前指定格請記下小字 3。": "Registre um 3 pequeno na casa-alvo atual.",
+    "請依序完成目前指定格的小字 3。": "Complete, na ordem, a anotação 3 na casa-alvo atual.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Observe os blocos 2 e 3: o candidato 3 fica restrito às duas casas inferiores de cada bloco, com duas possibilidades em cada um. Isso permite concluir que a casa-alvo superior do bloco 1 é 3. Desative Anotações e insira a resposta.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Correto! A casa-alvo superior do bloco 1 é 3. Você usou as restrições das posições candidatas nos blocos 2 e 3!",
+    "請選取第一宮最上方的指定格。": "Selecione a casa-alvo superior do bloco 1.",
+    "請先關閉筆記，這一步要填入正式答案。": "Desative Anotações primeiro; esta etapa exige inserir a resposta final.",
+    "推理結果是 3，請填入正式答案 3。": "A dedução é 3. Insira 3 como resposta final.",
+    "已清除選取格的筆記。請重新填入小字 3。": "A anotação da casa selecionada foi apagada. Insira novamente o 3 pequeno.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Selecione um 7 existente na grade para destacá-lo.",
+    "請先按盤面中已有的數字 3 反白。": "Selecione um 3 existente na grade para destacá-lo.",
+    "請先按盤面中的 3 反白。": "Selecione um 3 existente na grade para destacá-lo.",
+    "請先按盤面中的 7 反白。": "Selecione um 7 existente na grade para destacá-lo.",
+    "候選筆記進度 1 / 7": "Progresso das anotações candidatas 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (1/7).",
+    "候選筆記進度 2 / 7": "Progresso das anotações candidatas 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (2/7).",
+    "候選筆記進度 3 / 7": "Progresso das anotações candidatas 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (3/7).",
+    "候選筆記進度 4 / 7": "Progresso das anotações candidatas 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (4/7).",
+    "候選筆記進度 5 / 7": "Progresso das anotações candidatas 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (5/7).",
+    "候選筆記進度 6 / 7": "Progresso das anotações candidatas 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (6/7).",
+    "候選筆記進度 7 / 7": "Progresso das anotações candidatas 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Progresso da lição 1/4: complete a casa-alvo atual.",
+    "教學進度 2 / 4：請完成目前指定格": "Progresso da lição 2/4: complete a casa-alvo atual.",
+    "教學進度 3 / 4：請完成目前指定格": "Progresso da lição 3/4: complete a casa-alvo atual.",
+    "教學進度 4 / 4：請完成目前指定格": "Progresso da lição 4/4: complete a casa-alvo atual.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "O 7 está destacado. Selecione a primeira casa-alvo, ative Anotações e insira um 7 pequeno.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "O 7 já está destacado. Complete as quatro casas de anotação em ordem.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Selecione a primeira casa-alvo, ative Anotações e insira um 7 pequeno.",
+    "請移至下一個指定格，填入小字 7。": "Vá para a próxima casa-alvo e insira um 7 pequeno.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Depois de entender como os dois 7 candidatos eliminam o 7 das outras casas da coluna, registre um 7 pequeno na próxima casa-alvo.",
+    "請在最後一個指定格填入小字 7。": "Insira um 7 pequeno na última casa-alvo.",
+    "四個指定格的小字 7 全部完成！": "As quatro casas-alvo já têm o 7 pequeno.",
+    "四個筆記目標完成": "Quatro objetivos de anotação concluídos.",
+    "小字 7 已記錄。請繼續下一個指定格。": "O 7 pequeno foi anotado. Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado ({n}/7). Continue para a próxima casa-alvo.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Você anotou dois 7 pequenos, então nenhuma outra casa dessa coluna pode conter 7. Imagine que essas duas anotações deixam a coluna inteira destacada para o 7! Agora registre um 7 pequeno na próxima casa-alvo.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "As quatro casas de anotação estão concluídas. Desative Anotações e continue raciocinando.",
+    "請依序完成目前指定格的小字 7。": "Registre, na ordem, o 7 pequeno na casa-alvo atual.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "O 7 pequeno foi anotado ({n}/4). Continue para a próxima casa-alvo.",
+    "已清除選取格的筆記。請重新填入小字 7。": "A anotação da casa selecionada foi apagada. Insira novamente o 7 pequeno.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "O 7 pequeno foi anotado (1/4). Continue para a próxima casa-alvo.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "O 7 pequeno foi anotado (2/4). Continue para a próxima casa-alvo.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "O 7 pequeno foi anotado (3/4). Continue para a próxima casa-alvo.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "O 7 pequeno foi anotado (4/4). Continue para a próxima casa-alvo.",
+    "先按盤面中的 7 反白": "Destaque primeiro um 7 existente.",
+    "先按盤面中的 3 反白": "Destaque primeiro um 3 existente.",
+    "利用宮內候選位置推理": "Use as posições candidatas dentro dos blocos para deduzir a resposta.",
+    "已完成高級技巧（二）": "Técnica avançada (2) concluída.",
+    "請按下方 7，記下目前指定格的小字。": "Escolha 7 abaixo para registrar a anotação na casa-alvo atual.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Ative Anotações primeiro e insira um 7 pequeno na casa-alvo atual.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Ótimo! Você concluiu o desafio de dificuldade 90 e passou da etapa 47: o primeiro desafio após a contratação!",
+    "教學進度 {n} / 4：請完成目前指定格": "Progresso da lição {n}/4: complete a casa-alvo atual.",
+    "候選筆記進度 {n} / 7": "Progresso das anotações candidatas {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Ative Anotações e registre um 3 pequeno na casa-alvo ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (1/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (2/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (3/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (4/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (5/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (6/7). Continue para a próxima casa-alvo.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "O 3 pequeno foi anotado (7/7). Continue para a próxima casa-alvo.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Observe os blocos 2 e 3: o candidato 3 está limitado às duas casas inferiores de cada bloco. Desative Anotações e deduza a casa-alvo superior do bloco 1.",
+    "已完成數字 3 反白，請繼續目前教學。": "O 3 já está destacado. Continue a lição.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "O 3 está destacado. Ative Anotações e complete as sete casas-alvo em ordem.",
+    "第一步：請按盤面已有的數字 3 反白。": "Etapa 1: selecione um 3 existente na grade para destacá-lo.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Observe os blocos 2 e 3: o candidato 3 está limitado às duas casas inferiores de cada bloco. Desative Anotações e deduza a casa-alvo superior do bloco 1.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Selecione a casa-alvo superior do bloco 1 para inserir a resposta final 3.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Desative Anotações e escolha 3 abaixo para inserir a resposta final."
   }
 }

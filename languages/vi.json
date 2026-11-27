@@ -261,9 +261,19 @@
       "action": "Bắt đầu luyện tập"
     },
     {
-      "title": "Bước 45: Thử thách sau khi được tuyển dụng",
-      "description": "Vượt qua thử thách cuối cùng sau khi được tuyển dụng.",
-      "action": "Bắt đầu luyện tập"
+      "title": "Bước 45: Kỹ thuật Sudoku nâng cao (1) — Bài học từ tiền bối",
+      "description": "Tô sáng số 7, rồi ghi số 7 nhỏ vào bốn ô theo thứ tự. Dùng vị trí ứng viên để loại số 7 khỏi các ô còn lại trong cột.",
+      "action": "Bắt đầu bài học"
+    },
+    {
+      "title": "Bước 46: Kỹ thuật Sudoku nâng cao (2) — Bài học từ tiền bối",
+      "description": "Ghi số 3 nhỏ vào bảy ô. So sánh vị trí ứng viên trong ô giữa và ô bên phải, rồi suy ra số 3 ở phía trên ô bên trái.",
+      "action": "Bắt đầu bài học"
+    },
+    {
+      "title": "Bước 47: Thử thách đầu tiên sau khi được tuyển — Sudoku 9×9",
+      "description": "Chúc mừng bạn đã vượt qua vòng phỏng vấn cuối và được tuyển! Hãy vận dụng mọi kỹ năng để giải Sudoku khó hơn này.",
+      "action": "Bắt đầu thử thách"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Hoàn thành bài phỏng vấn cuối cùng."
     },
     "ninecombat5": {
-      "title": "Bước 45: Thử thách sau khi được tuyển dụng",
-      "instruction": "Vượt qua thử thách sau khi được tuyển dụng."
+      "title": "Bước 47: Thử thách đầu tiên sau khi được tuyển — Sudoku 9×9",
+      "instruction": "Chúc mừng bạn đã vượt qua vòng phỏng vấn cuối và được tuyển! Hoàn thành toàn bộ Sudoku bằng ghi chú, tô sáng và kiểm tra khi cần. Các số sai sẽ hiện màu đỏ sau khi kiểm tra."
+    },
+    "advancednote1": {
+      "title": "Bước 45: Kỹ thuật Sudoku nâng cao (1)",
+      "instruction": "Tô sáng số 7 có sẵn. Ghi bốn số 7 nhỏ vào các ô được chỉ định theo thứ tự. Sau hai ô đầu, hãy suy nghĩ cách chúng loại số 7 khỏi các ô còn lại trong cột."
+    },
+    "advancednote2": {
+      "title": "Bước 46: Kỹ thuật Sudoku nâng cao (2)",
+      "instruction": "Tô sáng số 3 có sẵn. Bật Ghi chú và ghi bảy số 3 nhỏ vào các ô được chỉ định. So sánh vị trí ứng viên ở ô 2 và ô 3, rồi suy ra số 3 ở phía trên ô 1."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Hãy chọn một ô trống trên bảng, sau đó chọn số.",
     "題目原有數字不能修改。": "Không thể thay đổi các số đã cho sẵn trong đề.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "Đã bật chế độ Ghi chú. Hãy chọn ô trống rồi chọn số bên dưới để ghi chú.",
-    "筆記模式已關閉。": "Đã tắt chế độ Ghi chú.",
+    "筆記模式已關閉。": "Ghi chú đã tắt.",
     "已取消所有金色反白。": "Đã xóa tất cả vùng tô sáng màu vàng.",
     "目前沒有選取空格，也沒有反金顯示。": "Hiện chưa chọn ô nào và không có vùng tô sáng màu vàng.",
     "目前沒有選取空格，也沒有反白區域。": "Hiện chưa chọn ô nào và không có vùng nào được tô sáng.",
@@ -559,6 +577,87 @@
     "直排": "cột dọc",
     "九宮格": "ô vuông 3×3",
     "橫排": "hàng ngang",
-    "提示：缺少的數字是 ": "Gợi ý: số còn thiếu là "
+    "提示：缺少的數字是 ": "Gợi ý: số còn thiếu là ",
+    "請先按盤面中已有的數字 7 反白。": "Chọn số 7 có sẵn trên bảng để tô sáng.",
+    "請先按盤面已有的數字 3 反白。": "Chọn số 3 có sẵn trên bảng để tô sáng.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "Số 7 đã được tô sáng. Bật Ghi chú và ghi số 7 nhỏ vào bốn ô mục tiêu theo thứ tự.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "Số 3 đã được tô sáng. Bật Ghi chú và ghi số 3 nhỏ vào bảy ô mục tiêu theo thứ tự.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Bật Ghi chú, rồi chọn số 7 bên dưới để ghi số nhỏ.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Bật Ghi chú, rồi chọn số 3 bên dưới để ghi số nhỏ.",
+    "請先選取目前指定格。": "Trước tiên, hãy chọn ô mục tiêu hiện tại.",
+    "請先開啟筆記，再填入小字 3。": "Trước tiên hãy bật Ghi chú, rồi nhập số 3 nhỏ.",
+    "目前指定格請記下小字 3。": "Ghi số 3 nhỏ vào ô mục tiêu hiện tại.",
+    "請依序完成目前指定格的小字 3。": "Hãy ghi số 3 nhỏ vào ô mục tiêu theo đúng thứ tự.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Quan sát ô 2 và ô 3: ứng viên 3 chỉ nằm ở hai ô phía dưới trong mỗi ô lớn, mỗi ô có hai khả năng. Vì vậy có thể xác định ô mục tiêu trên cùng của ô 1 là 3. Tắt Ghi chú và nhập đáp án.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Chính xác! Ô mục tiêu trên cùng của ô 1 là 3. Bạn đã suy luận bằng cách tận dụng giới hạn vị trí ứng viên ở ô 2 và ô 3!",
+    "請選取第一宮最上方的指定格。": "Hãy chọn ô mục tiêu trên cùng của ô 1.",
+    "請先關閉筆記，這一步要填入正式答案。": "Trước tiên hãy tắt Ghi chú; bước này cần nhập đáp án chính thức.",
+    "推理結果是 3，請填入正式答案 3。": "Kết luận là 3. Hãy nhập 3 làm đáp án chính thức.",
+    "已清除選取格的筆記。請重新填入小字 3。": "Đã xóa ghi chú ở ô được chọn. Hãy nhập lại số 3 nhỏ.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Chọn số 7 có sẵn trên bảng để tô sáng.",
+    "請先按盤面中已有的數字 3 反白。": "Chọn số 3 có sẵn trên bảng để tô sáng.",
+    "請先按盤面中的 3 反白。": "Chọn số 3 có sẵn trên bảng để tô sáng.",
+    "請先按盤面中的 7 反白。": "Chọn số 7 có sẵn trên bảng để tô sáng.",
+    "候選筆記進度 1 / 7": "Tiến độ ghi ứng viên 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (1/7).",
+    "候選筆記進度 2 / 7": "Tiến độ ghi ứng viên 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (2/7).",
+    "候選筆記進度 3 / 7": "Tiến độ ghi ứng viên 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (3/7).",
+    "候選筆記進度 4 / 7": "Tiến độ ghi ứng viên 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (4/7).",
+    "候選筆記進度 5 / 7": "Tiến độ ghi ứng viên 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (5/7).",
+    "候選筆記進度 6 / 7": "Tiến độ ghi ứng viên 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (6/7).",
+    "候選筆記進度 7 / 7": "Tiến độ ghi ứng viên 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Tiến độ bài học 1/4: hoàn thành ô mục tiêu hiện tại.",
+    "教學進度 2 / 4：請完成目前指定格": "Tiến độ bài học 2/4: hoàn thành ô mục tiêu hiện tại.",
+    "教學進度 3 / 4：請完成目前指定格": "Tiến độ bài học 3/4: hoàn thành ô mục tiêu hiện tại.",
+    "教學進度 4 / 4：請完成目前指定格": "Tiến độ bài học 4/4: hoàn thành ô mục tiêu hiện tại.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "Số 7 đã được tô sáng. Chọn ô mục tiêu đầu tiên, bật Ghi chú và nhập số 7 nhỏ.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "Đã tô sáng số 7. Hãy hoàn thành bốn ô ghi chú theo thứ tự.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Chọn ô mục tiêu đầu tiên, bật Ghi chú và nhập số 7 nhỏ.",
+    "請移至下一個指定格，填入小字 7。": "Chuyển đến ô mục tiêu tiếp theo và nhập số 7 nhỏ.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Sau khi hiểu hai ứng viên 7 loại số 7 khỏi các ô khác trong cột như thế nào, hãy ghi số 7 nhỏ vào ô mục tiêu tiếp theo.",
+    "請在最後一個指定格填入小字 7。": "Ghi số 7 nhỏ vào ô mục tiêu cuối cùng.",
+    "四個指定格的小字 7 全部完成！": "Cả bốn ô mục tiêu đã ghi số 7 nhỏ!",
+    "四個筆記目標完成": "Đã hoàn thành bốn ô ghi chú.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Đã ghi số 7 nhỏ. Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ ({n}/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Bạn đã ghi hai số 7 nhỏ, nên các ô khác trong cột không thể chứa 7. Hãy xem hai ghi chú này như thể cả cột đã được tô sáng cho số 7! Tiếp theo, ghi số 7 nhỏ vào ô mục tiêu kế tiếp.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Đã hoàn thành bốn ô ghi chú. Tắt Ghi chú và tiếp tục suy luận.",
+    "請依序完成目前指定格的小字 7。": "Hãy ghi số 7 nhỏ vào ô mục tiêu hiện tại theo đúng thứ tự.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Đã ghi số 7 nhỏ ({n}/4). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "已清除選取格的筆記。請重新填入小字 7。": "Đã xóa ghi chú ở ô được chọn. Hãy nhập lại số 7 nhỏ.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Đã ghi số 7 nhỏ (1/4). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Đã ghi số 7 nhỏ (2/4). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Đã ghi số 7 nhỏ (3/4). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Đã ghi số 7 nhỏ (4/4). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "先按盤面中的 7 反白": "Trước tiên hãy tô sáng số 7 có sẵn.",
+    "先按盤面中的 3 反白": "Trước tiên hãy tô sáng số 3 có sẵn.",
+    "利用宮內候選位置推理": "Dựa vào vị trí ứng viên trong các ô lớn để suy luận đáp án.",
+    "已完成高級技巧（二）": "Đã hoàn thành kỹ thuật nâng cao (2).",
+    "請按下方 7，記下目前指定格的小字。": "Chọn số 7 bên dưới để ghi số nhỏ vào ô mục tiêu hiện tại.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Trước tiên hãy bật Ghi chú, rồi nhập số 7 nhỏ vào ô mục tiêu hiện tại.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Tuyệt vời! Bạn đã hoàn thành thử thách độ khó 90 và vượt qua Bước 47: thử thách đầu tiên sau khi được tuyển!",
+    "教學進度 {n} / 4：請完成目前指定格": "Tiến độ bài học {n}/4: hoàn thành ô mục tiêu hiện tại.",
+    "候選筆記進度 {n} / 7": "Tiến độ ghi ứng viên {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Bật Ghi chú và ghi số 3 nhỏ vào ô mục tiêu ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (1/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (2/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (3/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (4/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (5/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (6/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Đã ghi số 3 nhỏ (7/7). Hãy tiếp tục đến ô mục tiêu tiếp theo.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Quan sát ô 2 và ô 3: ứng viên 3 chỉ giới hạn ở hai ô phía dưới mỗi ô lớn. Tắt Ghi chú và suy luận ô mục tiêu trên cùng của ô 1.",
+    "已完成數字 3 反白，請繼續目前教學。": "Đã tô sáng số 3. Hãy tiếp tục bài học.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "Số 3 đã được tô sáng. Bật Ghi chú và hoàn thành bảy ô mục tiêu theo thứ tự.",
+    "第一步：請按盤面已有的數字 3 反白。": "Bước 1: Chọn số 3 có sẵn trên bảng để tô sáng.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Quan sát ô 2 và ô 3: ứng viên 3 chỉ giới hạn ở hai ô phía dưới mỗi ô lớn. Tắt Ghi chú và suy luận ô mục tiêu trên cùng của ô 1.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Chọn ô mục tiêu trên cùng của ô 1 để nhập đáp án chính thức 3.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Tắt Ghi chú và chọn số 3 bên dưới để nhập đáp án chính thức."
   }
 }

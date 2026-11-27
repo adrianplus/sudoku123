@@ -261,9 +261,19 @@
       "action": "Abschlussgespräch starten"
     },
     {
-      "title": "Schritt 45: Erste Herausforderung nach der Einstellung – 9×9-Sudoku",
-      "description": "Herzlichen Glückwunsch zur Einstellung! Stellen Sie sich Ihrer ersten Herausforderung im neuen Unternehmen.",
-      "action": "Erste Herausforderung nach der Einstellung"
+      "title": "Schritt 45: Fortgeschrittene Sudoku-Technik (1) – Lektion vom Mentor",
+      "description": "Markieren Sie die 7 und tragen Sie anschließend nacheinander vier kleine 7en in die Zielzellen ein. Nutzen Sie die Kandidatenpositionen, um die 7 aus den übrigen Zellen der Spalte auszuschließen.",
+      "action": "Lektion starten"
+    },
+    {
+      "title": "Schritt 46: Fortgeschrittene Sudoku-Technik (2) – Lektion vom Mentor",
+      "description": "Notieren Sie sieben kleine 3en. Vergleichen Sie die Kandidatenpositionen im mittleren und rechten Block und leiten Sie dann die 3 oben im linken Block ab.",
+      "action": "Lektion starten"
+    },
+    {
+      "title": "Schritt 47: Erste Herausforderung nach der Einstellung – 9×9-Sudoku",
+      "description": "Glückwunsch zur bestandenen Abschlussprüfung und zur Einstellung! Nutzen Sie alle Fähigkeiten, um dieses schwierigere Sudoku zu lösen.",
+      "action": "Herausforderung starten"
     }
   ],
   "steps": {
@@ -444,8 +454,16 @@
       "instruction": "Abschließendes Bewerbungsgespräch. Lösen Sie dieses 9×9-Sudoku mit Notizen, Markierungen und Prüfung."
     },
     "ninecombat5": {
-      "title": "Schritt 45: Erste Herausforderung nach der Einstellung – 9×9-Sudoku",
-      "instruction": "Herzlichen Glückwunsch zur Einstellung! Stellen Sie sich Ihrer ersten Herausforderung im neuen Unternehmen."
+      "title": "Schritt 47: Erste Herausforderung nach der Einstellung – 9×9-Sudoku",
+      "instruction": "Glückwunsch zur bestandenen Abschlussprüfung und Einstellung! Lösen Sie das gesamte Sudoku mit Notizen, Markierungen und Prüfen nach Bedarf. Fehler werden nach dem Prüfen rot angezeigt."
+    },
+    "advancednote1": {
+      "title": "Schritt 45: Fortgeschrittene Sudoku-Technik (1)",
+      "instruction": "Markieren Sie eine vorhandene 7. Notieren Sie nacheinander vier kleine 7en in den Zielzellen. Überlegen Sie nach den ersten beiden, wie sie die 7 aus den übrigen Zellen der Spalte ausschließen."
+    },
+    "advancednote2": {
+      "title": "Schritt 46: Fortgeschrittene Sudoku-Technik (2)",
+      "instruction": "Markieren Sie eine vorhandene 3. Schalten Sie Notizen ein und notieren Sie sieben kleine 3en in den Zielzellen. Vergleichen Sie die Kandidaten in Block 2 und 3 und leiten Sie die 3 oben in Block 1 ab."
     }
   },
   "messages": {
@@ -458,7 +476,7 @@
     "請先點選棋盤上的空格，再選擇數字。": "Tippen Sie auf ein leeres Feld im Gitter und wählen Sie eine Zahl.",
     "題目原有數字不能修改。": "Die vorgegebenen Zahlen können nicht geändert werden.",
     "筆記模式已開啟。請選取空格，再按下方數字輸入小字。": "Der Notizmodus ist eingeschaltet. Wählen Sie ein leeres Feld und anschließend unten eine Zahl für eine Notiz.",
-    "筆記模式已關閉。": "Der Notizmodus ist ausgeschaltet.",
+    "筆記模式已關閉。": "Notizen sind ausgeschaltet.",
     "已取消所有金色反白。": "Alle goldenen Markierungen wurden entfernt.",
     "目前沒有選取空格，也沒有反金顯示。": "Es ist kein Feld ausgewählt und keine Zahl markiert.",
     "目前沒有選取空格，也沒有反白區域。": "Es ist kein Feld ausgewählt und kein Bereich markiert.",
@@ -559,6 +577,87 @@
     "第二十五步": "Schritt 25",
     "直排": "Spalte",
     "九宮格": "3×3-Block",
-    "橫排": "Zeile"
+    "橫排": "Zeile",
+    "請先按盤面中已有的數字 7 反白。": "Wählen Sie eine vorhandene 7 im Gitter aus, um sie zu markieren.",
+    "請先按盤面已有的數字 3 反白。": "Wählen Sie eine vorhandene 3 im Gitter aus, um sie zu markieren.",
+    "數字 7 已反白。請開啟筆記，依序在四個指定空格記下小字 7。": "7 ist markiert. Schalten Sie Notizen ein und tragen Sie der Reihe nach eine kleine 7 in die vier Zielzellen ein.",
+    "數字 3 已反白。請開啟筆記，依序在七個指定空格記下小字 3。": "3 ist markiert. Schalten Sie Notizen ein und tragen Sie der Reihe nach eine kleine 3 in die sieben Zielzellen ein.",
+    "請開啟筆記，再按下方 7 記錄小字。": "Schalten Sie Notizen ein und wählen Sie unten 7 für eine Notiz.",
+    "請開啟筆記，再按下方 3 記錄小字。": "Schalten Sie Notizen ein und wählen Sie unten 3 für eine Notiz.",
+    "請先選取目前指定格。": "Wählen Sie zuerst die aktuelle Zielzelle aus.",
+    "請先開啟筆記，再填入小字 3。": "Schalten Sie zuerst Notizen ein und tragen Sie dann eine kleine 3 ein.",
+    "目前指定格請記下小字 3。": "Notieren Sie eine kleine 3 in der aktuellen Zielzelle.",
+    "請依序完成目前指定格的小字 3。": "Tragen Sie die kleine 3 in der aktuellen Zielzelle der Reihe nach ein.",
+    "請觀察第二宮與第三宮：候選 3 都只在下面兩格，兩宮各有兩種可能。這使第一宮最上方的指定格可以確定是 3。請關閉筆記並填入正式答案。": "Beobachten Sie Block 2 und 3: Der Kandidat 3 ist jeweils auf die unteren zwei Zellen beschränkt, also gibt es pro Block zwei Möglichkeiten. Damit lässt sich die obere Zielzelle in Block 1 als 3 bestimmen. Schalten Sie Notizen aus und tragen Sie die Antwort ein.",
+    "正確！第一宮最上方的指定格填入 3。你已利用第二宮與第三宮候選位置的限制完成推理！": "Richtig! Die obere Zielzelle in Block 1 ist 3. Sie haben die Kandidatenbeschränkungen in Block 2 und 3 genutzt!",
+    "請選取第一宮最上方的指定格。": "Wählen Sie die obere Zielzelle in Block 1 aus.",
+    "請先關閉筆記，這一步要填入正式答案。": "Schalten Sie zuerst Notizen aus; in diesem Schritt wird die endgültige Antwort eingetragen.",
+    "推理結果是 3，請填入正式答案 3。": "Die Schlussfolgerung ist 3. Tragen Sie 3 als endgültige Antwort ein.",
+    "已清除選取格的筆記。請重新填入小字 3。": "Die Notiz in der ausgewählten Zelle wurde gelöscht. Tragen Sie die kleine 3 erneut ein.",
+    "請先按盤面中已有的數字 7，啟動反白。": "Wählen Sie eine vorhandene 7 im Gitter aus, um sie zu markieren.",
+    "請先按盤面中已有的數字 3 反白。": "Wählen Sie eine vorhandene 3 im Gitter aus, um sie zu markieren.",
+    "請先按盤面中的 3 反白。": "Wählen Sie eine vorhandene 3 im Gitter aus, um sie zu markieren.",
+    "請先按盤面中的 7 反白。": "Wählen Sie eine vorhandene 7 im Gitter aus, um sie zu markieren.",
+    "候選筆記進度 1 / 7": "Kandidaten-Notizen 1/7",
+    "請開啟筆記，依序在指定空格填入小字 3（1/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (1/7).",
+    "候選筆記進度 2 / 7": "Kandidaten-Notizen 2/7",
+    "請開啟筆記，依序在指定空格填入小字 3（2/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (2/7).",
+    "候選筆記進度 3 / 7": "Kandidaten-Notizen 3/7",
+    "請開啟筆記，依序在指定空格填入小字 3（3/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (3/7).",
+    "候選筆記進度 4 / 7": "Kandidaten-Notizen 4/7",
+    "請開啟筆記，依序在指定空格填入小字 3（4/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (4/7).",
+    "候選筆記進度 5 / 7": "Kandidaten-Notizen 5/7",
+    "請開啟筆記，依序在指定空格填入小字 3（5/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (5/7).",
+    "候選筆記進度 6 / 7": "Kandidaten-Notizen 6/7",
+    "請開啟筆記，依序在指定空格填入小字 3（6/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (6/7).",
+    "候選筆記進度 7 / 7": "Kandidaten-Notizen 7/7",
+    "請開啟筆記，依序在指定空格填入小字 3（7/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein (7/7).",
+    "教學進度 1 / 4：請完成目前指定格": "Lektionsfortschritt 1/4: Vervollständigen Sie die aktuelle Zielzelle.",
+    "教學進度 2 / 4：請完成目前指定格": "Lektionsfortschritt 2/4: Vervollständigen Sie die aktuelle Zielzelle.",
+    "教學進度 3 / 4：請完成目前指定格": "Lektionsfortschritt 3/4: Vervollständigen Sie die aktuelle Zielzelle.",
+    "教學進度 4 / 4：請完成目前指定格": "Lektionsfortschritt 4/4: Vervollständigen Sie die aktuelle Zielzelle.",
+    "數字 7 已反白。請選取第一個指定格，開啟筆記，再填入小字 7。": "7 ist markiert. Wählen Sie die erste Zielzelle, schalten Sie Notizen ein und tragen Sie eine kleine 7 ein.",
+    "已完成數字 7 反白，請依序完成四個筆記目標。": "Die 7 ist bereits markiert. Bearbeiten Sie die vier Notiz-Zielzellen der Reihe nach.",
+    "請選取第一個指定格，開啟筆記並填入小字 7。": "Wählen Sie die erste Zielzelle, schalten Sie Notizen ein und tragen Sie eine kleine 7 ein.",
+    "請移至下一個指定格，填入小字 7。": "Gehen Sie zur nächsten Zielzelle und tragen Sie eine kleine 7 ein.",
+    "理解兩個候選 7 的排除關係後，請在下一個指定格填入小字 7。": "Nachdem Sie verstanden haben, wie die beiden Kandidaten-7en andere Zellen der Spalte ausschließen, tragen Sie eine kleine 7 in die nächste Zielzelle ein.",
+    "請在最後一個指定格填入小字 7。": "Tragen Sie eine kleine 7 in die letzte Zielzelle ein.",
+    "四個指定格的小字 7 全部完成！": "Alle vier Zielzellen enthalten die kleine 7!",
+    "四個筆記目標完成": "Vier Notiz-Zielzellen abgeschlossen.",
+    "小字 7 已記錄。請繼續下一個指定格。": "Kleine 7 notiert. Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（{n}/7）。請繼續下一個指定格。": "Kleine 3 notiert ({n}/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "你按了兩個小字「7」，所以該直行都不能再填 7。你的心中要有這兩個小字就等於這一直行都反金了！接著請在下一個指定格填入小字 7。": "Sie haben zwei kleine 7en notiert, daher kann keine andere Zelle dieser Spalte eine 7 enthalten. Stellen Sie sich vor, die ganze Spalte wäre durch diese beiden Notizen für 7 markiert! Tragen Sie nun eine kleine 7 in die nächste Zielzelle ein.",
+    "已完成四個筆記目標，請關閉筆記並繼續推理。": "Alle vier Notiz-Zielzellen sind fertig. Schalten Sie Notizen aus und setzen Sie die Schlussfolgerung fort.",
+    "請依序完成目前指定格的小字 7。": "Tragen Sie der Reihe nach eine kleine 7 in die aktuelle Zielzelle ein.",
+    "小字 7 已記錄（{n}/4）。請繼續下一個指定格。": "Kleine 7 notiert ({n}/4). Fahren Sie mit der nächsten Zielzelle fort.",
+    "已清除選取格的筆記。請重新填入小字 7。": "Die Notiz in der ausgewählten Zelle wurde gelöscht. Tragen Sie die kleine 7 erneut ein.",
+    "小字 7 已記錄（1/4）。請繼續下一個指定格。": "Kleine 7 notiert (1/4). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 7 已記錄（2/4）。請繼續下一個指定格。": "Kleine 7 notiert (2/4). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 7 已記錄（3/4）。請繼續下一個指定格。": "Kleine 7 notiert (3/4). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 7 已記錄（4/4）。請繼續下一個指定格。": "Kleine 7 notiert (4/4). Fahren Sie mit der nächsten Zielzelle fort.",
+    "先按盤面中的 7 反白": "Markieren Sie zuerst eine vorhandene 7.",
+    "先按盤面中的 3 反白": "Markieren Sie zuerst eine vorhandene 3.",
+    "利用宮內候選位置推理": "Leiten Sie die Antwort anhand der Kandidatenpositionen in den Blöcken ab.",
+    "已完成高級技巧（二）": "Fortgeschrittene Technik (2) abgeschlossen.",
+    "請按下方 7，記下目前指定格的小字。": "Wählen Sie unten 7, um die Notiz in der aktuellen Zielzelle einzutragen.",
+    "請先按「筆記」開啟，再在目前指定格填入小字 7。": "Schalten Sie zuerst Notizen ein und tragen Sie eine kleine 7 in die aktuelle Zielzelle ein.",
+    "太好了！你完成了90分難度的挑戰，通過第四十七步：9X9數獨公司錄取後的第一次考驗！": "Großartig! Sie haben die Herausforderung mit Schwierigkeitsgrad 90 abgeschlossen und Schritt 47 bestanden: die erste Herausforderung nach der Einstellung!",
+    "教學進度 {n} / 4：請完成目前指定格": "Lektionsfortschritt {n}/4: Vervollständigen Sie die aktuelle Zielzelle.",
+    "候選筆記進度 {n} / 7": "Kandidaten-Notizen {n}/7",
+    "請開啟筆記，依序在指定空格填入小字 3（{n}/7）。": "Schalten Sie Notizen ein und tragen Sie eine kleine 3 in die Zielzelle ein ({n}/7).",
+    "小字 3 已記錄（1/7）。請繼續下一個指定格。": "Kleine 3 notiert (1/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（2/7）。請繼續下一個指定格。": "Kleine 3 notiert (2/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（3/7）。請繼續下一個指定格。": "Kleine 3 notiert (3/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（4/7）。請繼續下一個指定格。": "Kleine 3 notiert (4/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（5/7）。請繼續下一個指定格。": "Kleine 3 notiert (5/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（6/7）。請繼續下一個指定格。": "Kleine 3 notiert (6/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "小字 3 已記錄（7/7）。請繼續下一個指定格。": "Kleine 3 notiert (7/7). Fahren Sie mit der nächsten Zielzelle fort.",
+    "請觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Beobachten Sie Block 2 und 3: Kandidat 3 ist jeweils auf die unteren zwei Zellen beschränkt. Schalten Sie Notizen aus und leiten Sie die obere Zielzelle in Block 1 ab.",
+    "已完成數字 3 反白，請繼續目前教學。": "Die 3 ist bereits markiert. Fahren Sie mit der Lektion fort.",
+    "已完成數字 3 反白，請開啟筆記並依序完成七個目標格。": "3 ist markiert. Schalten Sie Notizen ein und bearbeiten Sie die sieben Zielzellen der Reihe nach.",
+    "第一步：請按盤面已有的數字 3 反白。": "Schritt 1: Wählen Sie eine vorhandene 3 im Gitter aus, um sie zu markieren.",
+    "觀察第二宮與第三宮：候選 3 都被限制在下面兩格。請關閉筆記，推理第一宮最上方的指定格。": "Beobachten Sie Block 2 und 3: Kandidat 3 ist jeweils auf die unteren zwei Zellen beschränkt. Schalten Sie Notizen aus und leiten Sie die obere Zielzelle in Block 1 ab.",
+    "請選取第一宮最上方的指定格，準備填入正式答案 3。": "Wählen Sie die obere Zielzelle in Block 1, um die endgültige 3 einzutragen.",
+    "請關閉筆記，按下方 3 填入正式答案。": "Schalten Sie Notizen aus und wählen Sie unten 3 für die endgültige Antwort."
   }
 }
